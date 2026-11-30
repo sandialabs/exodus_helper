@@ -1,10 +1,10 @@
 [build-system]
-requires = ['poetry_core>=1.0.0']
+requires = ['poetry_core>=2.0.0']
 build-backend = 'poetry.core.masonry.api'
 
 [tool.poetry]
 name = 'exodus_helper'
-version = '1.6.1'
+version = '1.6.2'
 description = 'A package for manipulating ExodusII databases'
 license = 'BSD-3-Clause'
 authors = ['Coleman Alleman <callema@sandia.gov>']
@@ -22,7 +22,7 @@ packages =[{include='exodus_helper'}]
 python = '>=3.11,<3.16'
 netCDF4 = '^1'
 numpy = '^2'
-packaging = '^24'
+packaging = '^26'
 scipy = '^1'
 docstr-coverage = {version = "*", optional = true}
 GitPython = {version = "*", optional = true}
